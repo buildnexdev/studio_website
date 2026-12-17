@@ -31,7 +31,7 @@ export default function App() {
     ['#product', 'Product'],
     ['#modules', 'Modules'],
     ['#plans', 'Plans'],
-    ['#register', 'Add company'],
+    ['#register', 'Book a free demo'],
   ];
 
   return (
@@ -49,7 +49,7 @@ export default function App() {
           ))}
         </ul>
         <a className="nav-cta" href="#register">
-          Add company
+          Book a free demo for 15 days
         </a>
         <button className="menu-btn" type="button" aria-label="Menu" onClick={() => setOpen((v) => !v)}>
           {open ? 'Close' : 'Menu'}
@@ -92,7 +92,7 @@ export default function App() {
               See the modules
             </a>
             <a className="btn btn-ghost" href="#register">
-              Add your company
+              Book a free demo for 15 days
             </a>
           </div>
         </div>
@@ -303,10 +303,10 @@ export default function App() {
         <div className="wrap">
           <div className="contact-box">
             <div>
-              <p className="eyebrow">Add company</p>
-              <h2>Register the studio, then log in.</h2>
+              <p className="eyebrow">Free 15-day demo</p>
+              <h2>Book a free demo for 15 days.</h2>
               <p style={{ color: 'var(--dust)', marginTop: 16 }}>
-                <strong>15 days free</strong> on the plan you selected. After the trial, pay that amount to keep using Framedesk. Login is on the
+                Tell us your studio details. You get <strong>15 days free</strong> on the plan you selected. After the demo, pay that amount to keep using Framedesk. Login is on the
                 studio app:{' '}
                 <a href={product.loginUrl} style={{ color: 'var(--copper-2)' }}>
                   studio.buildnexdev.in
@@ -357,7 +357,7 @@ export default function App() {
                 </p>
                 {signup.error ? <p className="form-error">{signup.error}</p> : null}
                 <button className="btn btn-fill" type="submit" disabled={signup.sending}>
-                  {signup.sending ? 'Registering…' : 'Register company'}
+                  {signup.sending ? 'Sending…' : 'Book a free demo for 15 days'}
                 </button>
               </form>
             )}
@@ -373,7 +373,7 @@ export default function App() {
       </div>
 
       <a className="float-cta" href="#register">
-        Add company
+        Book a free demo for 15 days
       </a>
     </div>
   );
